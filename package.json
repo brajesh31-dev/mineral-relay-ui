@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/mineral-relay-ui",
+  "version": "1.0.0",
+  "description": "Independent fictional mineral lab instruments with original facets and tactile motion.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": {
+    ".": "./mineral-relay-ui.js",
+    "./prism": "./prism/prism.js",
+    "./azimuth": "./azimuth/azimuth.js",
+    "./tray": "./tray/tray.js",
+    "./gate": "./gate/gate.js",
+    "./press": "./press/press.js",
+    "./settle": "./settle/settle.js",
+    "./matrix": "./matrix/matrix.js",
+    "./balance": "./balance/balance.js"
+  },
+  "files": [
+    "mineral-relay-ui.js",
+    "prism/prism.js",
+    "azimuth/azimuth.js",
+    "tray/tray.js",
+    "gate/gate.js",
+    "press/press.js",
+    "settle/settle.js",
+    "matrix/matrix.js",
+    "balance/balance.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mineral-relay-ui.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/chromium.mjs",
+    "build:pages": "node scripts/build-pages.mjs"
+  }
+}
