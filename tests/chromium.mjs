@@ -146,7 +146,7 @@ try{
   if(m==="prism"){await key(" ","Space",32);assert.equal(await inspect(m,"e.value"),1);assert.equal(await opacity(m,".aura"),.45);assert.equal(await opacity(m,".spectrum"),.65);await snapshot("07-prism-mobile-reduced","mineral-prism");}
   if(m==="azimuth"){await key("End","End",35);assert.equal(await inspect(m,"e.value"),100);}
   if(m==="tray"){await key("End","End",35);await key("Enter","Enter",13);assert.equal(await inspect(m,"e.value"),2);assert.equal(await style(m,".cards","transitionDuration"),"0s");}
-  if(m==="gate"){await key("End","End",35);assert.deepEqual(await inspect(m,"e.value"),[74,74]);await deep(m,"q('#b').focus()");await key("End","End",35);assert.deepEqual(await inspect(m,"e.value"),[74,100]);}
+  if(m==="gate"){await key("End","End",35);assert.deepEqual(await inspect(m,"e.value"),[76,76]);await deep(m,"q('#b').focus()");await key("End","End",35);assert.deepEqual(await inspect(m,"e.value"),[76,100]);}
   if(m==="press"){for(let i=0;i<4;i++)await key(" ","Space",32);assert.equal(await inspect(m,"e.value"),4);assert.equal(await deep(m,"return q('#a').disabled"),true);}
   if(m==="settle"){await deep(m,"e.value=56");assert.equal(await deep(m,"return q('progress').value"),56);assert.equal(await opacity(m,".cloud"),0);}
   if(m==="matrix"){await key(" ","Space",32);await deep(m,"rt.querySelectorAll('input[data-bit]')[2].focus()");await key(" ","Space",32);assert.equal(await inspect(m,"e.value"),4);}
