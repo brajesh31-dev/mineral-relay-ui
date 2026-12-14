@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 420" role="img" aria-labelledby="title desc"><title id="title">Mineral Relay control bench</title><desc id="desc">An etched plum specimen plate with quartz held in brass and a fan of pink, amber and blue light.</desc><defs>
+<linearGradient id="bench" x2="1" y2="1"><stop stop-color="#51384e"/><stop offset=".55" stop-color="#3d2e45"/><stop offset="1" stop-color="#302939"/></linearGradient><linearGradient id="quartz" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#79648c"/><stop offset=".47" stop-color="#b998c8"/><stop offset=".58" stop-color="#8c79aa"/><stop offset="1" stop-color="#ead3e8"/></linearGradient><linearGradient id="brass"><stop stop-color="#826b72"/><stop offset=".41" stop-color="#e5c5a0"/><stop offset=".56" stop-color="#b78a7e"/><stop offset="1" stop-color="#705863"/></linearGradient><radialGradient id="halo"><stop stop-color="#e6b9dd" stop-opacity=".42"/><stop offset="1" stop-color="#e6b9dd" stop-opacity="0"/></radialGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26L26 0m-26 .5h26" stroke="#f0c6d1" opacity=".14"/><circle cx="1" cy="1" r="1.25" fill="#e4c8cd" opacity=".46"/></pattern></defs>
+<rect x="1" y="1" width="1228" height="418" rx="24" fill="url(#bench)" stroke="#a78999" stroke-width="2"/><rect x="19" y="19" width="1192" height="382" rx="16" fill="url(#grid)" stroke="#927581"/>
+<path d="M31 90V31h72m1024 0h72v59m0 240v59h-72m-1024 0H31v-59" fill="none" stroke="#dfb99a" stroke-width="2"/>
+<path d="M36 335l150-26 115 21 145-23 122 21 184-25 100 22 180-41 166 37m-1162 34l128-20 174 16 156-18 145 15 167-15 147 12 178-13" fill="none" stroke="#c49da5" opacity=".4"/>
+<path d="M661 235h494v61H661z" fill="#5a4553" stroke="#a5848e" stroke-width="2"/><path d="M672 269h474m-474 12h474" stroke="#ab8f92" opacity=".59"/>
+<ellipse cx="930" cy="191" rx="243" ry="147" fill="url(#halo)"/>
+<path d="M674 188h164" stroke="#ffedb6" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke-width="4" stroke-linecap="round"><path d="M931 186l216-87" stroke="#fbd2a1"/><path d="M931 186l216-56" stroke="#f1a3ad"/><path d="M931 186l216-24" stroke="#dca1ea"/><path d="M931 186l216 15" stroke="#b0b0f2"/><path d="M931 186l216 53" stroke="#a7e7e0"/></g>
+<path d="M861 103l109 52-52 110-99-57z" fill="url(#quartz)" stroke="#e8cee9" stroke-width="2"/>
+<path d="M861 103l57 162-99-57z" fill="#6f587f"/><path d="M861 103l109 52-90 20-61 33z" fill="#cbaad1" opacity=".83"/><path d="M880 175l90-20-52 110z" fill="#a78dc1" opacity=".8"/>
+<path d="M862 109l52 146m-33-80l77-17m-78 17l-52 29" stroke="#f4dce7" stroke-width="1.7" opacity=".72" fill="none"/>
+<path d="M824 263h136v16H824z" fill="url(#brass)" stroke="#dbbc9c"/>
+<rect x="65" y="64" width="564" height="272" rx="11" fill="#3b2b3d" fill-opacity=".94" stroke="#a98a98"/>
+<text x="87" y="105" font-family="monospace" font-size="17" letter-spacing="4" fill="#f0c4a5">SPECIMEN BENCH / 07</text><path d="M85 125h522" stroke="#b38c96" opacity=".6"/>
+<text x="81" y="195" font-family="Georgia,serif" font-size="80" fill="#fff1e9" letter-spacing="-2">Mineral Relay</text>
+<text x="87" y="230" font-family="system-ui,sans-serif" font-size="21" fill="#efdade">Facets, stone mechanics, and optical signals</text>
+<text x="87" y="274" font-family="monospace" font-size="16" letter-spacing="2" fill="#f3c7ab">08 STANDALONE INSTRUMENTS</text><text x="87" y="306" font-family="system-ui,sans-serif" font-size="15" fill="#efdade">Original work by Brajesh Kumar</text></svg>
