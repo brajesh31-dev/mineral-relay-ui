@@ -1,0 +1,14 @@
+# Mineral Relay UI
+
+Eight independent fictional mineral bench Web Components.
+
+- [Prism Coupler](prism/): Tension the cradle, then couple the prism to split the light.
+- [Facet Azimuth](azimuth/): Rotate the facet target and watch the index settle against the etched wheel.
+- [Specimen Tray](tray/): Slide the tray to view its three different specimens.
+- [Light Gate Band](gate/): Set two physical-looking aperture marks without crossing their ranges.
+- [Stamp Index](press/): Index four specimen slots with a stone stamp, then reset the plate.
+- [Settling Viewer](settle/): Run a short illustrated settling cycle, pause it, or clear the chamber.
+- [Optic Matrix](matrix/): Open amber, lilac, and pearl channels independently.
+- [Sample Balance](balance/): Shift the sample load left or right and let the scale settle.
+- [API](docs/API.md)
+- [Release phases](PHASES.md)
