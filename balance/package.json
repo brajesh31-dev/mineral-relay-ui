@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/mineral-relay-ui-balance",
+  "version": "1.0.0",
+  "description": "Shift the sample load left or right and let the scale settle.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./balance.js",
+  "files": [
+    "balance.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/mineral-relay-ui.git",
+    "directory": "balance"
+  }
+}
