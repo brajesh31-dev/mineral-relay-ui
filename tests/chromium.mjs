@@ -81,7 +81,7 @@ try{
  while(Date.now()<until){short=Math.max(short,await opacity("prism",".aura"));await sleep(24)}
  assert.ok(short>.61&&short<.83,"a short hold must produce a milder spectrum crest: "+short);
  assert.deepEqual(await expr("changes"),[1,0,1]);
- await go("/dial/","mineral-azimuth");
+ await go("/azimuth/","mineral-azimuth");
  // The exact Chromium compositor remains real; only this control's frame
  // timestamps are stepped deterministically to guarantee intermediate evidence.
  const motion=await deep("azimuth",`
@@ -108,7 +108,7 @@ try{
  assert.ok(Math.abs(motion.angles.at(-1)-101.6)<.06,"analog needle should settle exactly");
  assert.ok(motion.peak>.75,"larger change should give a visible dial crest");
  await snapshot("04-azimuth-desktop-settled","mineral-azimuth");
- await go("/clock/","mineral-settle");
+ await go("/settle/","mineral-settle");
  await deep("settle","window.changes=[];e.addEventListener('mineral-value-change',ev=>changes.push(ev.detail.value));q('#a').focus()");
  await key(" ","Space",32);await waitFor(async()=>await inspect("settle","e.value")>=37,2300,"clock did not advance");
  await key(" ","Space",32);
@@ -125,7 +125,7 @@ try{
  assert.deepEqual(await expr("changes"),[100,0]);
  await cdp("Emulation.setDeviceMetricsOverride",{width:390,height:844,deviceScaleFactor:2,mobile:true});
  await cdp("Emulation.setTouchEmulationEnabled",{enabled:true,maxTouchPoints:1});
- await go("/flap/","mineral-prism");
+ await go("/prism/","mineral-prism");
  await deep("prism","q('#a').scrollIntoView({block:'center'})");
  const pt=await deep("prism","const r=q('#a').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}");
  await cdp("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[pt]}); await sleep(165);
