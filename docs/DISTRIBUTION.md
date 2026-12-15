@@ -7,7 +7,26 @@ Choose the path that matches your environment. Package manifests identify scoped
 | GitHub Pages | [Open the gallery](https://brajesh31-dev.github.io/mineral-relay-ui/) or a route such as [Prism Coupler](https://brajesh31-dev.github.io/mineral-relay-ui/prism/). | The interactive demonstration is available without installation. The [source marker](https://brajesh31-dev.github.io/mineral-relay-ui/version.json) identifies the deployed revision. |
 | Tagged GitHub Release | [Download v1.0.0](https://github.com/brajesh31-dev/mineral-relay-ui/releases/tag/v1.0.0), with a browser ZIP, the umbrella, eight individual tarballs and `SHA256SUMS`. | These immutable versioned downloads are distinct from a registry. Verify the downloaded bytes. |
 | Local checkout | Follow the [project quick start](../README.md#work-from-source) and pack from the component directory. | This reproduces the package locally without distributing it. |
-| GitHub Packages or public npm | Confirm a specific version on the intended registry before using a registry install command. | Neither repository tags nor local package names prove registry publication. The GitHub and npm registries are independent. |
+| GitHub Packages | [Browse the umbrella and all eight individual packages](https://github.com/users/brajesh31-dev/packages?repo_name=mineral-relay-ui). Each is listed at `1.0.0`. | GitHub Packages availability only; separate from npmjs.com. |
+| Public npm | Verify separately on npmjs.com before relying on a public registry installation. | No public npm publication is claimed here. |
+
+## Install from GitHub Packages
+
+In the consuming project, map this scope in `.npmrc`:
+
+~~~ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+~~~
+
+Follow [GitHub’s authentication instructions](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry). Keep credentials outside tracked files. Then install the umbrella or a single control:
+
+~~~sh
+npm install @brajesh31-dev/mineral-relay-ui@1.0.0
+# Or install only the prism:
+npm install @brajesh31-dev/mineral-relay-ui-prism@1.0.0
+~~~
+
+The listed versions were inspected independently. If registry access is unavailable, use the tagged and checksummed archive instead.
 
 ## Install the prism from a release archive
 
