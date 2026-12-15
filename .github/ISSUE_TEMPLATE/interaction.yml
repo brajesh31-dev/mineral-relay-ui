@@ -1,0 +1,34 @@
+name: Instrument or accessibility issue
+description: Report an input, motion, or rendered-state problem on the mineral bench.
+title: "[Instrument] "
+body:
+  - type: input
+    id: route
+    attributes:
+      label: Affected instrument and demo URL
+      placeholder: Prism Coupler on /prism/
+    validations:
+      required: true
+  - type: dropdown
+    id: input
+    attributes:
+      label: Input method
+      options:
+        - Pointer
+        - Touch
+        - Keyboard
+        - Assistive technology
+        - Programmatic API
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: What changed and what did you expect?
+      description: Include the initial value, gesture or key sequence, expected resting state, and whether reduced motion was active.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, version, device and viewport
